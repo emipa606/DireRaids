@@ -43,11 +43,11 @@ internal class DireRaidsMod : Mod
     ///     The settings-window
     ///     For more info: https://rimworldwiki.com/wiki/Modding_Tutorials/ModSettings
     /// </summary>
-    /// <param name="rect"></param>
-    public override void DoSettingsWindowContents(Rect rect)
+    /// <param name="inRect"></param>
+    public override void DoSettingsWindowContents(Rect inRect)
     {
         var listing_Standard = new Listing_Standard();
-        listing_Standard.Begin(rect);
+        listing_Standard.Begin(inRect);
         listing_Standard.Label("DireRaids.DangerSetting".Translate(), -1,
             "DireRaids.DangerSettingDescription".Translate());
         Settings.PointMult = Widgets.HorizontalSlider(listing_Standard.GetRect(20), Settings.PointMult, 0.1f, 10f,
